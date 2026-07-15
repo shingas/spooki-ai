@@ -1,3 +1,4 @@
+import { UserButton } from "@clerk/nextjs";
 import { PanelLeftClose, PanelLeftOpen } from "lucide-react";
 
 export interface EditorNavbarProps {
@@ -18,7 +19,9 @@ export function EditorNavbar({ isSidebarOpen, onToggle }: EditorNavbarProps) {
           {isSidebarOpen ? <PanelLeftClose className="h-5 w-5" /> : <PanelLeftOpen className="h-5 w-5" />}
         </button>
         <div className="text-sm font-semibold uppercase tracking-[0.16em] text-zinc-200">Spooki AI</div>
-        <div className="h-10 w-10" />
+        <div className="flex items-center">
+          <UserButton />
+        </div>
       </div>
     </header>
   );
