@@ -4,11 +4,11 @@ Update this file after every meaningful implementation change.
 
 ## Current Phase
 
-- Editor home sidebar wired to real project API
+- Editor workspace shell implemented
 
 ## Current Goal
 
-- Wire the editor home sidebar and dialogs to the real project API with server-side data fetching and real mutations.
+- Build the `/editor/[roomId]` workspace shell with server-side access checks and full-viewport layout.
 
 ## Completed
 
@@ -29,6 +29,7 @@ Update this file after every meaningful implementation change.
 - Created `components/editor/editor-home.tsx` client component that receives server-fetched projects and wires the hook to EditorLayout.
 - Removed old `components/editor/use-project-dialogs.ts` (replaced by the new hook).
 - Updated imports across `editor-layout.tsx` and `project-sidebar.tsx` to use the new hook types.
+- Implemented share dialog feature with API routes and UI components.
 
 ## In Progress
 
@@ -37,6 +38,7 @@ Update this file after every meaningful implementation change.
 ## Next Up
 
 - Implement the editor workspace route (`/editor/[slug]`) with Liveblocks canvas integration.
+- Verify share dialog works correctly with Clerk user enrichment.
 
 ## Open Questions
 
