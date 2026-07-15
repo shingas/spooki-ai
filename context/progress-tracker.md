@@ -4,11 +4,11 @@ Update this file after every meaningful implementation change.
 
 ## Current Phase
 
-- Auth feature implementation complete
+- Prisma data-layer implementation in progress
 
 ## Current Goal
 
-- Finish the Clerk authentication flow and route protection for the app.
+- Add the initial Prisma project models, cached client singleton, and first migration for project metadata.
 
 ## Completed
 
@@ -17,15 +17,16 @@ Update this file after every meaningful implementation change.
 - Built branded sign-in and sign-up pages with a compact two-panel layout, minimal styling, and no hardcoded color usage.
 - Added Clerk’s built-in user menu to the editor navbar for profile settings and sign-out.
 - Updated the route middleware proxy to protect all routes by default while keeping the sign-in, sign-up, and home routes publicly reachable for redirect handling.
-- Verified the implementation with a production build.
+- Verified the authentication implementation with a production build.
+- Added the initial Prisma schema for projects and collaborators, along with a cached Prisma client singleton.
 
 ## In Progress
 
-- Implementing the project dialog flow for the editor home screen and sidebar actions with mock project state.
+- Generating the Prisma migration and validating the build against the new schema.
 
 ## Next Up
 
-- Continue the editor workspace experience and project flows now that authentication is wired in.
+- Continue the editor workspace experience and project flows now that the database layer is wired in.
 
 ## Open Questions
 
