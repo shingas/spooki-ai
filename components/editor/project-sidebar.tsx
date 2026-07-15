@@ -6,7 +6,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
-import type { ProjectDialogType, ProjectItem } from "./use-project-dialogs";
+import type { ProjectDialogType, ProjectItem } from "@/hooks/use-project-actions";
 
 export interface ProjectSidebarProps {
   isOpen: boolean;

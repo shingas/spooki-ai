@@ -3,11 +3,11 @@
 import React, { useMemo, useState } from "react";
 import { EditorNavbar } from "./editor-navbar";
 import { ProjectSidebar } from "./project-sidebar";
-import type { UseProjectDialogsResult } from "./use-project-dialogs";
+import type { UseProjectActionsResult } from "@/hooks/use-project-actions";
 
 interface EditorLayoutProps {
   children: React.ReactNode;
-  projectDialogs: UseProjectDialogsResult;
+  projectDialogs: UseProjectActionsResult;
 }
 
 export function EditorLayout({ children, projectDialogs }: EditorLayoutProps) {
